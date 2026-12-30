@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sticky Wall</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+  <link href="assets/style.css" rel="stylesheet">
+</head>
+<body>
+  <div id="box">
+    <div id="sidebar">
+      <h2>Menu <i class="fa-solid fa-bars"></i></h2>
+      <input type="text" id="search" placeholder="Search">
+      <h4>TASKS</h4>
+      <button id="all" class="selected"><i class="fa-solid fa-note-sticky"></i> Sticky Wall <span id="allCount">0</span></button>
+      <button id="pending"><i class="fa-solid fa-hourglass-half"></i> Pending <span id="pendingCount">0</span></button>
+      <button id="completed"><i class="fa-solid fa-square-check"></i> Completed <span id="completedCount">0</span></button>
+      <h4>LISTS</h4>
+      <p><i class="fa-solid fa-square personal"></i> Personal</p>
+      <p><i class="fa-solid fa-square work"></i> Work</p>
+      <p><i class="fa-solid fa-square list1"></i> List 1</p>
+      <p>+ Add New List</p>
+      <h4>TAGS</h4>
+      <p><span class="color1">Tag 1</span> <span class="color2">Tag 2</span> <span>+ Add Tag</span></p>
+      <p><i class="fa-solid fa-sliders"></i> Settings</p>
+      <p><i class="fa-solid fa-right-from-bracket"></i> Sign out</p>
+    </div>
+
+    <div id="content">
+      <h1>Sticky Wall</h1>
+      <p id="info"></p>
+      <p id="error"></p>
+
+      <div id="addBox" hidden>
+        <input type="text" id="newTodo" placeholder="Write a to-do">
+        <button id="addButton">Add</button>
+        <button id="closeButton">Close</button>
+      </div>
+
+      <div id="notes">
+        <div class="note color0"><h3>Social Media</h3><p>User 13</p><p>Pending</p></div>
+        <div class="note color1"><h3>Content Strategy</h3><p>User 13</p><p>Pending</p></div>
+        <div class="note color2"><h3>Email Tests</h3><p>User 13</p><p>Pending</p></div>
+        <div class="note plus">+</div>
+      </div>
+    </div>
+  </div>
+  <script src="assets/script.js"></script>
+</body>
+</html>
